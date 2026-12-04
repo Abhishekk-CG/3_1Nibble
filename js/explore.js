@@ -85,6 +85,7 @@ function renderExploreResults() {
     return;
   }
   emptyEl.hidden = true;
+// by abhishek
 
   for (var j = 0; j < filtered.length; j++) {
     grid.appendChild(Scholarly.createScholarshipCard(filtered[j], studentProfile, { showCompare: false }));
