@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var doneText = document.getElementById('fp-done-text');
 
   if (!form) return;
-
+// by abhishek
   form.addEventListener('submit', function (event) {
     event.preventDefault();
     errEl.textContent = '';
