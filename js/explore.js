@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
     exploreDataset = data.scholarships;
     renderExploreResults();
   });
-
+// by abhishek
   var controls = ['ex-search', 'ex-type', 'ex-course', 'ex-state', 'ex-deadline'];
   for (var i = 0; i < controls.length; i++) {
     var el = document.getElementById(controls[i]);
