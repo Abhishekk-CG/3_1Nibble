@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function () {
       toggleBtn.setAttribute('aria-label', isHidden ? 'Hide password' : 'Show password');
     });
   }
-
+// by abhishek
   if (demoBtn) {
     demoBtn.addEventListener('click', function () {
       var profile = Scholarly.getProfile();
